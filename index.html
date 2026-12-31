@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="icon" href="./daylens.svg" type="image/svg+xml">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><title>DayLens · 时间分析</title>
+    <script type="module" crossorigin src="./assets/index-DfsZHD_G.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DJ9_WvPr.css">
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="mast-inner">
+        <div class="brand"><img src="./daylens.svg" alt="" width="36" height="36"><div><strong>DayLens</strong><span>个人时间分析</span></div></div>
+        <div class="header-actions">
+          <button id="sources" class="header-button" type="button"></button>
+          <button id="upload" class="primary" type="button"></button>
+          <input id="file" type="file" accept=".ics,.json,text/calendar,application/json" multiple hidden>
+        </div>
+      </div>
+    </header>
+    <main class="shell">
+      <div class="notice" id="notice" role="status"></div>
+      <div id="workspace"></div>
+    </main>
+    <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+
+  </body>
+</html>
